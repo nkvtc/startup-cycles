@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Where are we in the startup cycle?</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<main>
+  <header>
+    <p class="kicker">Micro-report · <span data-fill="edition"></span></p>
+    <h1>Where are we in the startup cycle?</h1>
+    <p class="dek">What Y Combinator is funding now, how earlier waves rose and faded, and how this market run compares with the dot-com and 2021 runs.</p>
+    <p class="asof" data-fill="asof"></p>
+  </header>
+
+  <section class="tiles" id="tiles" aria-label="Headline numbers"></section>
+
+  <section class="short">
+    <h2>The short version</h2>
+    <ul>
+      <li><strong>AI is the default, not a category.</strong> <span data-fill="ai-now"></span> of YC's <span data-fill="year"></span> class mention AI in their tags or description, against <span data-fill="ai-then"></span> in <span data-fill="year-4"></span>.</li>
+      <li><strong>The fastest-growing theme is physical.</strong> Hardware and robotics went from <span data-fill="hw-then"></span> of the class in <span data-fill="year-3"></span> to <span data-fill="hw-now"></span> in <span data-fill="year"></span>. The SaaS label went the other way, from <span data-fill="saas-then"></span> to <span data-fill="saas-now"></span>.</li>
+      <li><strong>The exit window is narrow.</strong> <span data-fill="ipo-now"></span> US companies went public in the 12 months to <span data-fill="ipo-month"></span>. The record is <span data-fill="ipo-peak"></span>, in the 12 months to <span data-fill="ipo-peak-month"></span>.</li>
+      <li><strong>The market run resembles dot-com at the same age.</strong> <span data-fill="ai-months"></span> months after ChatGPT's release the Nasdaq stands at <span data-fill="ai-mult"></span> its starting level. At the same point after the Netscape IPO it stood at <span data-fill="dc-mult"></span>, went on to <span data-fill="dc-peak"></span>, then lost <span data-fill="dc-fall"></span> of that peak. A resemblance is not a forecast.</li>
+    </ul>
+  </section>
+
+  <section>
+    <h2>What is being funded now</h2>
+    <p>Accelerator classes are an early signal: companies in a class today are the ones raising Series A in one to two years. YC's public directory lists <span data-fill="yc-total"></span> companies, each with a batch, an industry, tags and a description, which is enough to see what founders are building and how that has shifted.</p>
+    <figure id="fig-cohorts"></figure>
+    <figure id="fig-ai"></figure>
+    <figure id="fig-momentum"></figure>
+  </section>
+
+  <section>
+    <h2>Waves: each theme has its moment</h2>
+    <p>Every row below is scaled to that theme's own peak, so the darkest cell shows when a theme was hottest, not how big it was. Rows are sorted by the year each theme peaked: social and mobile first, then marketplaces, SaaS and fintech around 2021 and 2022, and AI and hardware at or near their peak now. Some themes fade fast once they peak. Crypto dropped to a quarter of its peak share within a year, and SaaS and fintech halved within three.</p>
+    <figure id="fig-waves"></figure>
+    <figure id="fig-industry"></figure>
+  </section>
+
+  <section>
+    <h2>What became of each class</h2>
+    <p>Exits lag funding by years. Of the companies in the <span data-fill="mature-range"></span> classes, <span data-fill="mature-exit"></span> have been acquired or gone public, <span data-fill="mature-dead"></span> are inactive, and the rest are still operating. The recent classes are almost all still active because not enough time has passed, not because they are doing better.</p>
+    <figure id="fig-outcomes"></figure>
+  </section>
+
+  <section>
+    <h2>The exit window opens and closes</h2>
+    <p>IPO counts are the clearest cycle in startup data. Windows open for a few years and then shut. The first-day price jump is a rough gauge of froth: it averaged <span data-fill="ret-peak"></span> in the 12 months to <span data-fill="ret-peak-month"></span>. The interest-rate panel is context, not an explanation: the 2021 window opened with rates near zero, while the late-1990s one opened with rates around 5%.</p>
+    <figure id="fig-exit"></figure>
+  </section>
+
+  <section>
+    <h2>Parallels: this run against the last two</h2>
+    <p>Each line is the Nasdaq Composite, set to 100 in the month a run began. The starting months are a choice (the Netscape IPO, the cut to zero rates, the release of ChatGPT), and a different choice moves the lines. The chart shows where the current run sits against the shape of the earlier ones. It cannot say what happens next.</p>
+    <figure id="fig-runs"></figure>
+  </section>
+
+  <section>
+    <h2>How to read this</h2>
+    <ul class="notes">
+      <li><strong>The YC directory is not a census.</strong> It lists companies that chose to be public, and recent batches are still being filled in. The <span data-fill="partial-year"></span> class has <span data-fill="partial-n"></span> companies so far and is left out of every chart.</li>
+      <li><strong>Themes use today's words.</strong> A company counts toward a theme when one of its tags, its industry or its description matches. Descriptions get rewritten, so an older company that pivoted to AI counts as AI in its original class. A company can count toward several themes.</li>
+      <li><strong>Status is as of today.</strong> "Inactive" and "Acquired" are YC's labels and say nothing about the size of an exit.</li>
+      <li><strong>IPO counts use Jay Ritter's "net" definition</strong>, which leaves out SPACs, closed-end funds, penny stocks and similar listings.</li>
+      <li><strong>Nothing here is investment advice.</strong> The overlays show resemblance between periods, not a prediction.</li>
+    </ul>
+  </section>
+
+  <footer>
+    <p><strong>Sources</strong></p>
+    <ul id="sources"></ul>
+    <p>Every number on this page comes from <code>python pipeline/build.py</code>. The code, the data behind every chart and the rebuild steps are on <a href="https://github.com/nkvtc/startup-cycles">GitHub</a>.</p>
+  </footer>
+</main>
+<script src="data.js"></script>
+<script src="charts.js"></script>
+<script src="report.js"></script>
+</body>
+</html>

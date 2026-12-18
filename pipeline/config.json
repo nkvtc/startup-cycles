@@ -1,0 +1,118 @@
+{
+  "user_agent": "startup-cycles-report/1.0",
+  "sources": {
+    "yc": {
+      "url": "https://yc-oss.github.io/api/companies/all.json",
+      "path": "data/raw/yc/companies.json",
+      "credit": "Y Combinator company directory, via the yc-oss/api mirror"
+    },
+    "ipo": {
+      "url": "https://site.warrington.ufl.edu/ritter/files/IPOALL.xlsx",
+      "path": "data/raw/ritter/IPOALL.xlsx",
+      "credit": "Jay R. Ritter, University of Florida, monthly IPO statistics"
+    },
+    "nasdaq": {
+      "url": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=NASDAQCOM&fq=Monthly&fam=avg",
+      "path": "data/raw/fred_nasdaq/NASDAQCOM.csv",
+      "credit": "Nasdaq Composite, monthly average, via FRED (Federal Reserve Bank of St. Louis)"
+    },
+    "fedfunds": {
+      "url": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=FEDFUNDS",
+      "path": "data/raw/fred_fedfunds/FEDFUNDS.csv",
+      "credit": "Effective federal funds rate, monthly, via FRED (Federal Reserve Bank of St. Louis)"
+    }
+  },
+
+  "share_first_year": 2010,
+  "macro_first_month": "1976-01",
+
+  "industry_groups": ["B2B", "Consumer", "Healthcare", "Fintech", "Industrials"],
+
+  "themes": [
+    {
+      "id": "mobile", "label": "Mobile apps",
+      "tags": [],
+      "keywords": "\\biphone\\b|\\bios\\b|\\bandroid\\b|mobile app"
+    },
+    {
+      "id": "social", "label": "Social & messaging",
+      "tags": ["Social", "Social Media", "Social Network", "Messaging", "Community", "Dating", "Chat"],
+      "subindustries": ["Consumer -> Social"],
+      "keywords": "social network|social media"
+    },
+    {
+      "id": "marketplace", "label": "Marketplaces",
+      "tags": ["Marketplace"],
+      "keywords": "marketplace"
+    },
+    {
+      "id": "commerce", "label": "E-commerce & delivery",
+      "tags": ["E-commerce", "E-Commerce", "Delivery", "Grocery", "Ghost Kitchens", "Retail", "Retail Tech", "Subscriptions"],
+      "keywords": "e-?commerce|food delivery|grocery delivery|same-day delivery|last-mile"
+    },
+    {
+      "id": "saas", "label": "SaaS",
+      "tags": ["SaaS"],
+      "keywords": "\\bsaas\\b"
+    },
+    {
+      "id": "education", "label": "Education",
+      "tags": ["Education", "eLearning", "Edtech"],
+      "industries": ["Education"],
+      "keywords": ""
+    },
+    {
+      "id": "hardware", "label": "Hardware & robotics",
+      "tags": ["Hardware", "Robotics", "Hard Tech", "Drones", "IoT", "Semiconductors", "Electronics", "3D Printing"],
+      "keywords": "\\brobots?\\b|\\brobotics\\b|\\bhardware\\b|\\bdrones?\\b"
+    },
+    {
+      "id": "health", "label": "Healthcare & bio",
+      "tags": ["Biotech", "Healthcare", "Health Tech", "Digital Health", "Therapeutics", "Medical Devices"],
+      "industries": ["Healthcare"],
+      "keywords": ""
+    },
+    {
+      "id": "fintech", "label": "Fintech",
+      "tags": ["Fintech", "Payments", "Neobank", "Banking as a Service", "Lending", "Consumer Finance"],
+      "industries": ["Fintech"],
+      "keywords": ""
+    },
+    {
+      "id": "devtools", "label": "Developer tools & infrastructure",
+      "tags": ["Developer Tools", "Open Source", "API", "APIs", "Infrastructure", "DevOps", "DevSecOps", "Databases", "Cloud Computing", "Kubernetes", "Monitoring"],
+      "keywords": ""
+    },
+    {
+      "id": "crypto", "label": "Crypto & web3",
+      "tags": ["Crypto / Web3", "DeFi", "Cryptocurrency"],
+      "keywords": "\\bcrypto|blockchain|\\bweb3\\b|bitcoin|ethereum|\\bnfts?\\b|\\bdefi\\b|stablecoin"
+    },
+    {
+      "id": "climate", "label": "Climate & energy",
+      "tags": ["Climate", "ClimateTech", "Energy", "Solar Power", "Renewable Energy", "Energy Storage", "Carbon Capture and Removal", "Electric Vehicles", "Sustainability"],
+      "keywords": "\\bclimate\\b|\\bcarbon\\b|\\bsolar\\b|renewable|\\bnuclear\\b"
+    },
+    {
+      "id": "defense", "label": "Defense & space",
+      "tags": ["Defense", "Aerospace", "Satellites", "Space Exploration", "Commercial Space Launch"],
+      "keywords": "\\bmilitary\\b|\\bsatellites?\\b|spacecraft|aerospace|defense tech|department of defense|national security"
+    },
+    {
+      "id": "ai", "label": "AI & machine learning",
+      "tags": ["AI", "Generative AI", "Machine Learning", "AI Assistant", "Conversational AI", "AIOps", "Computer Vision", "Reinforcement Learning", "Deep Learning", "NLP", "ML", "AI-Enhanced Learning", "AI-powered Drug Discovery", "Chatbot", "Speech Recognition", "Data Labeling"],
+      "keywords": "\\bai\\b|artificial intelligence|machine learning|\\bllms?\\b|\\bgpt|deep learning|neural net"
+    },
+    {
+      "id": "agents", "label": "AI agents",
+      "tags": [],
+      "keywords": "agentic|\\bai[- ]agents?\\b|\\b(voice|autonomous|coding|browser|support|sales) agents?\\b"
+    }
+  ],
+
+  "market_runs": [
+    {"id": "dotcom", "label": "Dot-com run", "anchor": "Netscape IPO", "start": "1995-08", "end": "2002-10"},
+    {"id": "zirp", "label": "2020–21 run", "anchor": "rates cut to zero", "start": "2020-03", "end": "2022-12"},
+    {"id": "ai", "label": "AI run", "anchor": "ChatGPT release", "start": "2022-11", "end": null}
+  ]
+}

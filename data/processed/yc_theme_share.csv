@@ -1,0 +1,256 @@
+year,theme,companies,share_pct
+2010,Mobile apps,7,11.11
+2011,Mobile apps,10,9.52
+2012,Mobile apps,17,11.41
+2013,Mobile apps,6,6.06
+2014,Mobile apps,18,11.84
+2015,Mobile apps,14,6.54
+2016,Mobile apps,15,6.7
+2017,Mobile apps,8,3.32
+2018,Mobile apps,10,3.61
+2019,Mobile apps,9,2.45
+2020,Mobile apps,9,2.05
+2021,Mobile apps,21,2.9
+2022,Mobile apps,11,1.75
+2023,Mobile apps,5,1.01
+2024,Mobile apps,14,2.38
+2025,Mobile apps,12,1.93
+2026,Mobile apps,13,1.52
+2010,Social & messaging,10,15.87
+2011,Social & messaging,12,11.43
+2012,Social & messaging,17,11.41
+2013,Social & messaging,5,5.05
+2014,Social & messaging,10,6.58
+2015,Social & messaging,14,6.54
+2016,Social & messaging,17,7.59
+2017,Social & messaging,20,8.3
+2018,Social & messaging,16,5.78
+2019,Social & messaging,25,6.79
+2020,Social & messaging,23,5.25
+2021,Social & messaging,38,5.25
+2022,Social & messaging,23,3.65
+2023,Social & messaging,6,1.22
+2024,Social & messaging,18,3.06
+2025,Social & messaging,14,2.25
+2026,Social & messaging,12,1.41
+2010,Marketplaces,7,11.11
+2011,Marketplaces,18,17.14
+2012,Marketplaces,12,8.05
+2013,Marketplaces,18,18.18
+2014,Marketplaces,16,10.53
+2015,Marketplaces,20,9.35
+2016,Marketplaces,23,10.27
+2017,Marketplaces,30,12.45
+2018,Marketplaces,19,6.86
+2019,Marketplaces,31,8.42
+2020,Marketplaces,41,9.36
+2021,Marketplaces,61,8.43
+2022,Marketplaces,51,8.1
+2023,Marketplaces,21,4.26
+2024,Marketplaces,17,2.89
+2025,Marketplaces,16,2.57
+2026,Marketplaces,17,1.99
+2010,E-commerce & delivery,2,3.17
+2011,E-commerce & delivery,10,9.52
+2012,E-commerce & delivery,9,6.04
+2013,E-commerce & delivery,14,14.14
+2014,E-commerce & delivery,14,9.21
+2015,E-commerce & delivery,21,9.81
+2016,E-commerce & delivery,23,10.27
+2017,E-commerce & delivery,17,7.05
+2018,E-commerce & delivery,25,9.03
+2019,E-commerce & delivery,38,10.33
+2020,E-commerce & delivery,41,9.36
+2021,E-commerce & delivery,83,11.46
+2022,E-commerce & delivery,57,9.05
+2023,E-commerce & delivery,28,5.68
+2024,E-commerce & delivery,19,3.23
+2025,E-commerce & delivery,16,2.57
+2026,E-commerce & delivery,15,1.76
+2010,SaaS,4,6.35
+2011,SaaS,18,17.14
+2012,SaaS,18,12.08
+2013,SaaS,9,9.09
+2014,SaaS,21,13.82
+2015,SaaS,37,17.29
+2016,SaaS,29,12.95
+2017,SaaS,28,11.62
+2018,SaaS,45,16.25
+2019,SaaS,69,18.75
+2020,SaaS,129,29.45
+2021,SaaS,221,30.52
+2022,SaaS,183,29.05
+2023,SaaS,136,27.59
+2024,SaaS,91,15.45
+2025,SaaS,72,11.58
+2026,SaaS,61,7.15
+2010,Education,1,1.59
+2011,Education,7,6.67
+2012,Education,9,6.04
+2013,Education,6,6.06
+2014,Education,7,4.61
+2015,Education,6,2.8
+2016,Education,10,4.46
+2017,Education,10,4.15
+2018,Education,14,5.05
+2019,Education,19,5.16
+2020,Education,18,4.11
+2021,Education,39,5.39
+2022,Education,14,2.22
+2023,Education,9,1.83
+2024,Education,10,1.7
+2025,Education,14,2.25
+2026,Education,3,0.35
+2010,Hardware & robotics,1,1.59
+2011,Hardware & robotics,3,2.86
+2012,Hardware & robotics,9,6.04
+2013,Hardware & robotics,10,10.1
+2014,Hardware & robotics,15,9.87
+2015,Hardware & robotics,22,10.28
+2016,Hardware & robotics,31,13.84
+2017,Hardware & robotics,25,10.37
+2018,Hardware & robotics,26,9.39
+2019,Hardware & robotics,38,10.33
+2020,Hardware & robotics,28,6.39
+2021,Hardware & robotics,49,6.77
+2022,Hardware & robotics,32,5.08
+2023,Hardware & robotics,19,3.85
+2024,Hardware & robotics,48,8.15
+2025,Hardware & robotics,76,12.22
+2026,Hardware & robotics,198,23.21
+2010,Healthcare & bio,0,0.0
+2011,Healthcare & bio,6,5.71
+2012,Healthcare & bio,7,4.7
+2013,Healthcare & bio,11,11.11
+2014,Healthcare & bio,13,8.55
+2015,Healthcare & bio,34,15.89
+2016,Healthcare & bio,32,14.29
+2017,Healthcare & bio,40,16.6
+2018,Healthcare & bio,70,25.27
+2019,Healthcare & bio,51,13.86
+2020,Healthcare & bio,73,16.67
+2021,Healthcare & bio,113,15.61
+2022,Healthcare & bio,78,12.38
+2023,Healthcare & bio,63,12.78
+2024,Healthcare & bio,74,12.56
+2025,Healthcare & bio,59,9.49
+2026,Healthcare & bio,81,9.5
+2010,Fintech,2,3.17
+2011,Fintech,10,9.52
+2012,Fintech,9,6.04
+2013,Fintech,7,7.07
+2014,Fintech,22,14.47
+2015,Fintech,27,12.62
+2016,Fintech,24,10.71
+2017,Fintech,36,14.94
+2018,Fintech,38,13.72
+2019,Fintech,67,18.21
+2020,Fintech,90,20.55
+2021,Fintech,159,21.96
+2022,Fintech,171,27.14
+2023,Fintech,81,16.43
+2024,Fintech,59,10.02
+2025,Fintech,44,7.07
+2026,Fintech,83,9.73
+2010,Developer tools & infrastructure,3,4.76
+2011,Developer tools & infrastructure,14,13.33
+2012,Developer tools & infrastructure,15,10.07
+2013,Developer tools & infrastructure,8,8.08
+2014,Developer tools & infrastructure,10,6.58
+2015,Developer tools & infrastructure,20,9.35
+2016,Developer tools & infrastructure,15,6.7
+2017,Developer tools & infrastructure,14,5.81
+2018,Developer tools & infrastructure,20,7.22
+2019,Developer tools & infrastructure,42,11.41
+2020,Developer tools & infrastructure,69,15.75
+2021,Developer tools & infrastructure,93,12.85
+2022,Developer tools & infrastructure,98,15.56
+2023,Developer tools & infrastructure,113,22.92
+2024,Developer tools & infrastructure,111,18.85
+2025,Developer tools & infrastructure,113,18.17
+2026,Developer tools & infrastructure,140,16.41
+2010,Crypto & web3,0,0.0
+2011,Crypto & web3,2,1.9
+2012,Crypto & web3,1,0.67
+2013,Crypto & web3,1,1.01
+2014,Crypto & web3,4,2.63
+2015,Crypto & web3,2,0.93
+2016,Crypto & web3,2,0.89
+2017,Crypto & web3,4,1.66
+2018,Crypto & web3,11,3.97
+2019,Crypto & web3,10,2.72
+2020,Crypto & web3,6,1.37
+2021,Crypto & web3,22,3.04
+2022,Crypto & web3,41,6.51
+2023,Crypto & web3,8,1.62
+2024,Crypto & web3,7,1.19
+2025,Crypto & web3,12,1.93
+2026,Crypto & web3,14,1.64
+2010,Climate & energy,0,0.0
+2011,Climate & energy,0,0.0
+2012,Climate & energy,2,1.34
+2013,Climate & energy,0,0.0
+2014,Climate & energy,4,2.63
+2015,Climate & energy,12,5.61
+2016,Climate & energy,12,5.36
+2017,Climate & energy,14,5.81
+2018,Climate & energy,11,3.97
+2019,Climate & energy,18,4.89
+2020,Climate & energy,17,3.88
+2021,Climate & energy,40,5.52
+2022,Climate & energy,38,6.03
+2023,Climate & energy,17,3.45
+2024,Climate & energy,15,2.55
+2025,Climate & energy,11,1.77
+2026,Climate & energy,40,4.69
+2010,Defense & space,0,0.0
+2011,Defense & space,0,0.0
+2012,Defense & space,2,1.34
+2013,Defense & space,0,0.0
+2014,Defense & space,3,1.97
+2015,Defense & space,1,0.47
+2016,Defense & space,7,3.12
+2017,Defense & space,4,1.66
+2018,Defense & space,1,0.36
+2019,Defense & space,9,2.45
+2020,Defense & space,5,1.14
+2021,Defense & space,19,2.62
+2022,Defense & space,15,2.38
+2023,Defense & space,7,1.42
+2024,Defense & space,17,2.89
+2025,Defense & space,22,3.54
+2026,Defense & space,54,6.33
+2010,AI & machine learning,4,6.35
+2011,AI & machine learning,7,6.67
+2012,AI & machine learning,13,8.72
+2013,AI & machine learning,5,5.05
+2014,AI & machine learning,22,14.47
+2015,AI & machine learning,43,20.09
+2016,AI & machine learning,40,17.86
+2017,AI & machine learning,60,24.9
+2018,AI & machine learning,76,27.44
+2019,AI & machine learning,93,25.27
+2020,AI & machine learning,126,28.77
+2021,AI & machine learning,239,33.01
+2022,AI & machine learning,298,47.3
+2023,AI & machine learning,354,71.81
+2024,AI & machine learning,491,83.36
+2025,AI & machine learning,535,86.01
+2026,AI & machine learning,699,81.95
+2010,AI agents,0,0.0
+2011,AI agents,0,0.0
+2012,AI agents,3,2.01
+2013,AI agents,0,0.0
+2014,AI agents,2,1.32
+2015,AI agents,0,0.0
+2016,AI agents,7,3.12
+2017,AI agents,6,2.49
+2018,AI agents,11,3.97
+2019,AI agents,8,2.17
+2020,AI agents,15,3.42
+2021,AI agents,32,4.42
+2022,AI agents,74,11.75
+2023,AI agents,78,15.82
+2024,AI agents,123,20.88
+2025,AI agents,177,28.46
+2026,AI agents,232,27.2
